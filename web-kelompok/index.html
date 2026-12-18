@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting App | Cloud Computing</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f3f7ff;
+            color: #172554;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0b1f4d;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #60a5fa;
+        }
+
+        .hero {
+            padding: 85px 8%;
+            background: linear-gradient(135deg, #0b1f4d, #1764c0);
+            color: white;
+            text-align: center;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #ffffff20;
+            border: 1px solid #ffffff50;
+            padding: 7px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #dbeafe;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 13px 28px;
+            background: white;
+            color: #1255a5;
+            text-decoration: none;
+            border-radius: 9px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #dbeafe;
+            transform: translateY(-3px);
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        section {
+            margin-bottom: 65px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-title h2 {
+            font-size: 29px;
+            color: #123b79;
+        }
+
+        .section-title p {
+            color: #64748b;
+            margin-top: 8px;
+        }
+
+        .about {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px #0b1f4d0d;
+        }
+
+        .about p {
+            color: #475569;
+            text-align: justify;
+        }
+
+        .members {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .member {
+            background: white;
+            padding: 24px;
+            border-radius: 13px;
+            border: 1px solid #dbeafe;
+            transition: 0.3s;
+        }
+
+        .member:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px #2563eb15;
+        }
+
+        .number {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .member h3 {
+            margin: 8px 0;
+            font-size: 17px;
+        }
+
+        .member p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .tech {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .tech span {
+            background: white;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            border-radius: 30px;
+            padding: 11px 22px;
+            font-weight: 600;
+        }
+
+        .container-info {
+            background: #dbeafe;
+            border-left: 5px solid #2563eb;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .container-info p {
+            color: #334155;
+        }
+
+        footer {
+            background: #0b1f4d;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 28px 15px;
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 18px 5%;
+            }
+
+            .hero {
+                padding: 65px 6%;
+            }
+
+            .members {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 45px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CLOUD<span>VOTE.</span></div>
+        <div>Universitas Lampung</div>
+    </header>
+
+    <div class="hero">
+        <div class="tag">TUGAS BESAR CLOUD COMPUTING 2026</div>
+
+        <h1>Aplikasi Voting di Container</h1>
+
+        <p>
+            Implementasi aplikasi voting berbasis container
+            menggunakan Docker dan Docker Compose sebagai
+            penerapan teknologi Cloud Computing.
+        </p>
+
+        <a href="http://localhost:8080" class="button">
+            Buka Aplikasi Voting →
+        </a>
+    </div>
+
+    <main>
+
+        <section>
+            <div class="section-title">
+                <h2>Tentang Proyek</h2>
+                <p>Mengenal implementasi aplikasi voting kami</p>
+            </div>
+
+            <div class="about">
+                <p>
+                    Aplikasi Voting merupakan sistem pemungutan suara
+                    digital yang memungkinkan pengguna memberikan
+                    pilihan melalui antarmuka web dan melihat hasil
+                    voting secara langsung. Sistem ini dibangun
+                    menggunakan beberapa layanan yang berjalan
+                    secara terpisah dalam container Docker.
+                    Docker Compose digunakan untuk mengatur,
+                    menjalankan, dan menghubungkan setiap layanan
+                    agar dapat bekerja sebagai satu kesatuan aplikasi.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>Anggota Kelompok</h2>
+                <p>Ilmu Komputer - FMIPA Universitas Lampung</p>
+            </div>
+
+            <div class="members">
+
+                <div class="member">
+                    <div class="number">ANGGOTA 01</div>
+                    <h3>Misele Aisya Saram</h3>
+                    <p>NPM: 2417051017</p>
+                </div>
+
+                <div class="member">
+                    <div class="number">ANGGOTA 02</div>
+                    <h3>Kamila Putri Hasan</h3>
+                    <p>NPM: 2417051026</p>
+                </div>
+
+                <div class="member">
+                    <div class="number">ANGGOTA 03</div>
+                    <h3>Wiyanda Savitri</h3>
+                    <p>NPM: 2457051007</p>
+                </div>
+
+                <div class="member">
+                    <div class="number">ANGGOTA 04</div>
+                    <h3>Ni Kadek Wahyu Fortuna</h3>
+                    <p>NPM: 2417051060</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>Teknologi yang Digunakan</h2>
+                <p>Teknologi pendukung implementasi sistem</p>
+            </div>
+
+            <div class="tech">
+                <span>Docker</span>
+                <span>Docker Compose</span>
+                <span>Python</span>
+                <span>Node.js</span>
+                <span>.NET</span>
+                <span>Redis</span>
+                <span>PostgreSQL</span>
+                <span>Nginx</span>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>Container Tambahan</h2>
+                <p>Web informasi kelompok</p>
+            </div>
+
+            <div class="container-info">
+                <p>
+                    <strong>web-kelompok</strong> merupakan container
+                    tambahan yang dikembangkan secara mandiri oleh
+                    kelompok menggunakan Nginx. Container ini
+                    menyediakan halaman informasi identitas kelompok
+                    dan dokumentasi singkat proyek. Layanan ini
+                    diintegrasikan dengan aplikasi voting melalui
+                    Docker Compose dan diakses melalui port 8090.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <strong>Kelompok Tugas Besar Cloud Computing</strong>
+        <br>
+        Ilmu Komputer | FMIPA | Universitas Lampung
+        <br><br>
+        © 2026 - Aplikasi Voting di Container
+    </footer>
+
+</body>
+</html>
